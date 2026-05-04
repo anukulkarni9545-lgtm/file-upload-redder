@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "TechNova Solutions",
+    "type": "Small",
+    "required_skills": ["python", "django", "html"],
+    "min_experience_years": 0,
+    "max_experience_years": 2,
+    "description": "A fast growing startup building cool tools."
+  },
+  {
+    "id": 2,
+    "name": "WebSphere Dynamics",
+    "type": "Mid",
+    "required_skills": ["javascript", "react", "node.js"],
+    "min_experience_years": 2,
+    "max_experience_years": 5,
+    "description": "B2B SaaS platform for e-commerce."
+  },
+  {
+    "id": 3,
+    "name": "GlobalTech Corp",
+    "type": "MNC",
+    "required_skills": ["python", "aws", "system design"],
+    "min_experience_years": 5,
+    "max_experience_years": 15,
+    "description": "Leading global tech giant looking for senior engineers."
+  },
+  {
+    "id": 4,
+    "name": "AI Startup Inc",
+    "type": "Small",
+    "required_skills": ["python", "machine learning", "pytorch"],
+    "min_experience_years": 1,
+    "max_experience_years": 4,
+    "description": "Y-Combinator backed AI startup."
+  },
+  {
+    "id": 5,
+    "name": "FinTech Innovators",
+    "type": "Mid",
+    "required_skills": ["python", "sql", "pandas"],
+    "min_experience_years": 3,
+    "max_experience_years": 7,
+    "description": "Revolutionizing payment processing systems."
+  },
+  {
+    "id": 6,
+    "name": "MegaSoft Systems",
+    "type": "MNC",
+    "required_skills": ["java", "spring boot", "microservices", "python"],
+    "min_experience_years": 4,
+    "max_experience_years": 20,
+    "description": "Multinational corporation providing enterprise software solutions."
+  },
+  {
+    "id": 7,
+    "name": "Creative Agency Web",
+    "type": "Small",
+    "required_skills": ["html", "css", "javascript"],
+    "min_experience_years": 0,
+    "max_experience_years": 3,
+    "description": "Boutique web design and development agency."
+  },
+  {
+    "id": 8,
+    "name": "DataDrive Cloud",
+    "type": "Mid",
+    "required_skills": ["python", "javascript", "vue", "docker"],
+    "min_experience_years": 2,
+    "max_experience_years": 6,
+    "description": "Cloud storage and analytics provider."
+  },
+  {
+    "id": 9,
+    "name": "Search Engine Giant",
+    "type": "MNC",
+    "required_skills": ["python", "c++", "distributed systems", "html", "javascript"],
+    "min_experience_years": 0,
+    "max_experience_years": 20,
+    "description": "Top tier tech company."
+  }
+]
